@@ -1,0 +1,29 @@
+<resources>
+    <string name="flow_vpn_connected">VPN 已连接</string>
+    <string name="flow_vpn_starting">正在连接 VPN…</string>
+    <string name="flow_proxy_running">代理运行中</string>
+    <string name="flow_current_node">当前节点：%1$s</string>
+    <string name="flow_strategy_pick">%1$s · 策略当前选择：%2$s</string>
+    <string name="flow_strategy">策略：%1$s</string>
+    <string name="flow_direct">直连</string>
+    <string name="flow_rule_routing">规则路由 · 多个出站</string>
+    <string name="flow_node_unknown">当前节点暂不可用</string>
+    <string name="flow_usage">本次 VPN 流量：%1$s</string>
+    <string name="flow_unavailable">暂不可用</string>
+    <string name="flow_disconnect">断开连接</string>
+    <string name="flow_change_node">更换节点</string>
+    <string name="flow_connected_short">已连接</string>
+    <string name="flow_upload">上传：%1$s</string>
+    <string name="flow_download">下载：%1$s</string>
+    <string name="flow_delay">节点延迟：%1$s</string>
+    <string name="flow_elapsed">连接时长：%1$s</string>
+    <string name="flow_ms">%1$d ms</string>
+    <string name="flow_connect_success">连接成功</string>
+    <string name="flow_connect_success_short">连接成功</string>
+    <string name="flow_disconnect_soon">即将断开 VPN</string>
+    <string name="flow_disconnect_soon_short">即将断开</string>
+    <string name="flow_countdown_seconds">剩余 %1$d 秒</string>
+    <string name="flow_disconnecting">正在断开 VPN…</string>
+    <string name="flow_disconnecting_short">正在断开</string>
+    <string name="flow_disconnected">已断开连接</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="smart_connect_label">Monex Flow Smart Connect</string>
+    <string name="smart_connect_accessibility_description">Responds to app switches to connect or disconnect VPN for selected apps. It cannot read screen content or typed text.</string>
+</resources>

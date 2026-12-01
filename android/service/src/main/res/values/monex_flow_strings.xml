@@ -1,0 +1,29 @@
+<resources>
+    <string name="flow_vpn_connected">VPN connected</string>
+    <string name="flow_vpn_starting">Connecting VPN…</string>
+    <string name="flow_proxy_running">Proxy running</string>
+    <string name="flow_current_node">Selected node: %1$s</string>
+    <string name="flow_strategy_pick">%1$s · current strategy pick: %2$s</string>
+    <string name="flow_strategy">Strategy: %1$s</string>
+    <string name="flow_direct">Direct</string>
+    <string name="flow_rule_routing">Rule routing · multiple destinations</string>
+    <string name="flow_node_unknown">Selected node unavailable</string>
+    <string name="flow_usage">VPN session traffic: %1$s</string>
+    <string name="flow_unavailable">Unavailable</string>
+    <string name="flow_disconnect">Disconnect</string>
+    <string name="flow_change_node">Change node</string>
+    <string name="flow_connected_short">Connected</string>
+    <string name="flow_upload">Upload: %1$s</string>
+    <string name="flow_download">Download: %1$s</string>
+    <string name="flow_delay">Node delay: %1$s</string>
+    <string name="flow_elapsed">Duration: %1$s</string>
+    <string name="flow_ms">%1$d ms</string>
+    <string name="flow_connect_success">Connected successfully</string>
+    <string name="flow_connect_success_short">Success</string>
+    <string name="flow_disconnect_soon">VPN disconnects soon</string>
+    <string name="flow_disconnect_soon_short">Ending</string>
+    <string name="flow_countdown_seconds">Time left: %1$d s</string>
+    <string name="flow_disconnecting">Disconnecting VPN…</string>
+    <string name="flow_disconnecting_short">Ending</string>
+    <string name="flow_disconnected">VPN disconnected</string>
+</resources>

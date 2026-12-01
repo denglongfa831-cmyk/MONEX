@@ -1,0 +1,4 @@
+<resources>
+    <string name="smart_connect_label">Monex Flow 智能连接</string>
+    <string name="smart_connect_accessibility_description">检测应用切换，为所选应用连接或断开 VPN。服务无法读取屏幕内容或输入文字。</string>
+</resources>

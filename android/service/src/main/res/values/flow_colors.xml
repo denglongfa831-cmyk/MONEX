@@ -1,0 +1,5 @@
+<resources>
+    <color name="flow_delay_fast">#067342</color>
+    <color name="flow_delay_medium">#8A5100</color>
+    <color name="flow_delay_slow">#B3261E</color>
+</resources>
